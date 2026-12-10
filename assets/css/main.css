@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary: #23A6F0;
+    --color-background: #252B42;
+    --font-sans: 'Montserrat', sans-serif;
+}
+@utility hvr{
+    @apply  hover:text-primary hover:transform hover:scale-105 transition-all duration-300;
+}
+
+@utility con{
+    @apply container mx-auto px-4;
+}
+
